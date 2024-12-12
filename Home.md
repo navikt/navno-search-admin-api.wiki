@@ -11,8 +11,8 @@ Mapping til indeksen defineres av Content-klassen i et delt biblioteket. Ved dep
 - **teamOwnedBy**: Team som eier innholdet.
 - **href**: Url til innholdet.
 - **title**: Tittel til innholdet.
-- **ingress**: Ingress til innholdet.
-- **text**: Selve innholdsteksten.
+- **ingress**: Ingress til innholdet. HTML-tags og XP-macros filtreres ut.
+- **text**: Selve innholdsteksten. HTML-tags og XP-macros filtreres ut.
 - **allText**: Tittel, ingress og innholdstekst konkatenert.
 - **type**: Innholdstype (f.eks. situasjonsside, aktuelt, skjema osv.)
 - **createdAt**: Timestamp for når innhold ble opprettet.
