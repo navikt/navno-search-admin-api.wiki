@@ -5,22 +5,22 @@ Eksponerer endepunkter for å indeksere innhold, hente ut alt innholdet for et t
 Merk at det i praksis er kun ett team (vårt eget) som indekserer innhold per i dag, men vi har lagt opp til at andre teams potensielt skal kunne indeksere innholdet sitt til vår søkeindeks.
 
 # Felter i indeks
-- **id**: 
-- **teamOwnedBy**: 
-- **href**: 
-- **title**: 
-- **ingress**: 
-- **text**: 
-- **allText**: 
-- **type**: 
-- **createdAt**: 
-- **lastUpdated**: 
-- **sortByDate**: 
-- **audience**: 
-- **language**: 
-- **fylke**: 
-- **metatags**: 
-- **languageRefs**: 
+- **id**: Iden til innholdet. I vårt tilfelle er dette samme id som i CMSet vårt. Id som sendes inn til api prefixes med teamnavn slik at forskjellige teams skal kunne bruke samme indeks uten at det blir id-kollisjoner.
+- **teamOwnedBy**: Team som eier innholdet.
+- **href**: Url til innholdet.
+- **title**: Tittel til innholdet.
+- **ingress**: Brødtekst til innholdet.
+- **text**: Selve innholdsteksten.
+- **allText**: Tittel, ingress og innholdstekst konkatenert.
+- **type**: Innholdstype (f.eks. situasjonsside, aktuelt, skjema osv.)
+- **createdAt**: Timestamp for når innhold ble opprettet.
+- **lastUpdated**: Timestamp for når innhold sist ble oppdatert.
+- **sortByDate**: Timestamp som skal brukes til sortering i søket. For nyheter er det `createdAt`, ellers er det `lastUpdated`.
+- **audience**: Mågruppe for innholdet.
+- **language**: Innholdets språk/målform.
+- **fylke**: Brukes dersom innholdet er lokalt for et fylke.
+- **metatags**: Brukes for å avgjøre hvilken fasett søketreffet skal sorteres i.
+- **languageRefs**: En liste av andre språk innholdet finnes på.
 
 # Tekstanalyse ved indeksering
 
