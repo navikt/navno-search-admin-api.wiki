@@ -1,1 +1,9 @@
-Welcome to the navno-search-admin-api wiki!
+Backend for å administrere og populere Opensearch-index som brukes i søk på nav.no.
+
+# Endepunkter
+
+# Felter i indeks
+
+# Tekstanalyse ved indeksering
+
+## Synonymer
