@@ -10,8 +10,8 @@ Mapping til indeksen defineres av Content-klassen i et delt biblioteket. Ved dep
 - **id**: Iden til innholdet. I vårt tilfelle er dette samme id som i CMSet vårt. Id som sendes inn til api prefixes med teamnavn slik at forskjellige teams skal kunne bruke samme indeks uten at det blir id-kollisjoner.
 - **teamOwnedBy**: Team som eier innholdet.
 - **href**: Url til innholdet.
-- **title**: Ingress til innholdet.
-- **ingress**: Brødtekst til innholdet.
+- **title**: Tittel til innholdet.
+- **ingress**: Ingress til innholdet.
 - **text**: Selve innholdsteksten.
 - **allText**: Tittel, ingress og innholdstekst konkatenert.
 - **type**: Innholdstype (f.eks. situasjonsside, aktuelt, skjema osv.)
