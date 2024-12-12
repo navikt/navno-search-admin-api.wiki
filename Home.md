@@ -4,6 +4,8 @@ Eksponerer endepunkter for å indeksere innhold, hente ut alt innholdet for et t
 
 Merk at det i praksis er kun ett team (vårt eget) som indekserer innhold per i dag, men vi har lagt opp til at andre teams potensielt skal kunne indeksere innholdet sitt til vår søkeindeks.
 
+Mapping til indeksen defineres av Content-klassen i et delt biblioteket. Ved deploy av appen opprettes indeksen dersom den ikke allerede eksisterer.
+
 # Felter i indeks
 - **id**: Iden til innholdet. I vårt tilfelle er dette samme id som i CMSet vårt. Id som sendes inn til api prefixes med teamnavn slik at forskjellige teams skal kunne bruke samme indeks uten at det blir id-kollisjoner.
 - **teamOwnedBy**: Team som eier innholdet.
