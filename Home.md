@@ -13,7 +13,7 @@ Mapping til indeksen defineres av [Content](https://github.com/navikt/navno-sear
 - **title**: Tittel til innholdet.
 - **ingress**: Ingress til innholdet. HTML-tags og XP-macros filtreres ut.
 - **text**: Selve innholdsteksten. HTML-tags og XP-macros filtreres ut.
-- **allText**: Tittel, ingress og innholdstekst konkatenert.
+- **allText**: Tittel, ingress og innholdstekst konkatenert. Brukes i søket for å sjekke om innhold inneholder søketermene spredt utover de ulike tekstfeltene.
 - **type**: Innholdstype (f.eks. situasjonsside, aktuelt, skjema osv.)
 - **createdAt**: Timestamp for når innhold ble opprettet.
 - **lastUpdated**: Timestamp for når innhold sist ble oppdatert.
