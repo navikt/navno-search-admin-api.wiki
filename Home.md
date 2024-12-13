@@ -38,7 +38,7 @@ Alt av analysis-config ligger i index-settings.json. Disse er i hovedsak tilpass
     * Brukes ved søk i norske tekstfelter
     * Basert på [innebygd norwegian analyzer](https://opensearch.org/docs/latest/analyzers/language-analyzers/norwegian/)
 * custom_english
-    * Brukes ved indeksering av, øg søk i, engelske tekstfelter
+    * Brukes ved indeksering av, og søk i, engelske tekstfelter
     * Basert på [innebygd english analyzer](https://opensearch.org/docs/latest/analyzers/language-analyzers/english/)
 * custom_standard
     * Brukes i alle tekstfelter for indeksering og søk i et eget inner field som brukes til eksakte frasesøk
