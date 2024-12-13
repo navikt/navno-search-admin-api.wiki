@@ -26,3 +26,20 @@ Mapping til indeksen defineres av Content-klassen i et delt biblioteket. Ved dep
 
 Hvert av tekstfeltene har tre subfelter - en, no og other. Dersom innholdet er på engelsk, populeres en-feltet. Dersom det er på norsk, populeres no. Ellers populeres other. I praksis er kun ett av disse feltene satt. Dette gjøres så man kan bruke forskjellige [analyzers](https://opensearch.org/docs/latest/analyzers/)for forskjellige språk, men likevel søke på tvers av ulike språk vha et wildcard-query.
 
+# Analyzers
+Alt av analysis-config ligger i index-settings.json. Disse er i hovedsak tilpassede versjoner av innebygde analyzers. Alle fjerner soft hyphens og zero width space. Her er følgende analyzers konfigurert:
+* custom_norwegian_index
+    * Brukes ved indeksering av norske tekstfelter
+    * Basert på [innebygd norwegian analyzer](https://opensearch.org/docs/latest/analyzers/language-analyzers/norwegian/), men med custom synonymer
+* custom_norwegian_ngrams
+    * Brukes ved indeksering av norske titler og ingresser (i et eget inner field)
+    * Basert på [innebygd norwegian analyzer](https://opensearch.org/docs/latest/analyzers/language-analyzers/norwegian/), men med en ngram multiplexer
+* custom_norwegian_search
+    * Brukes ved søk i norske tekstfelter
+    * Basert på [innebygd norwegian analyzer](https://opensearch.org/docs/latest/analyzers/language-analyzers/norwegian/)
+* custom_english
+    * Brukes ved indeksering av, øg søk i, engelske tekstfelter
+    * Basert på [innebygd english analyzer](https://opensearch.org/docs/latest/analyzers/language-analyzers/english/)
+* custom_standard
+    * Brukes i alle tekstfelter for indeksering og søk i et eget inner field som brukes til eksakte frasesøk
+    * Basert på [innebygd standard analyzer](https://opensearch.org/docs/latest/analyzers/language-analyzers/standard/)
