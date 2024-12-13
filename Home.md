@@ -24,6 +24,5 @@ Mapping til indeksen defineres av Content-klassen i et delt biblioteket. Ved dep
 - **metatags**: Brukes for å avgjøre hvilken fasett søketreffet skal sorteres i.
 - **languageRefs**: En liste av andre språk innholdet finnes på.
 
-# Tekstanalyse ved indeksering
+Hvert av tekstfeltene har tre subfelter - en, no og other. Dersom innholdet er på engelsk, populeres en-feltet. Dersom det er på norsk, populeres no. Ellers populeres other. I praksis er kun ett av disse feltene satt. Dette gjøres så man kan bruke forskjellige [analyzers](https://opensearch.org/docs/latest/analyzers/)for forskjellige språk, men likevel søke på tvers av ulike språk vha et wildcard-query.
 
-## Synonymer
