@@ -45,4 +45,4 @@ Alt av analysis-config ligger i index-settings.json. Disse er i hovedsak tilpass
     * Basert på [innebygd standard analyzer](https://opensearch.org/docs/latest/analyzers/language-analyzers/standard/)
 
 ### Synonymer
-Merk at synonym-filteret ligger sist av filtrene. Dette betyr at synonymer som konfigureres må være på samme form som de ville vært om de var ferdig analysert. For eksempel: `"betvil, bestrid"` i stedet for `"betvile, bestride"`. På denne måten blir "betvile", "betviler", "betvilende" synonymt med "bestride", "bestrider", "bestridende" osv. uavhengig av ordendelser. Man kan brukes dev tools console for å finne riktig analysert versjon av et ord.
+Merk at synonym-filteret ligger sist i filter-pipelinen. Dette betyr at synonymer som konfigureres må være på samme form som de ville vært om de var ferdig analysert. For eksempel: `"betvil, bestrid"` i stedet for `"betvile, bestride"`. På denne måten blir "betvile", "betviler", "betvilende" synonymt med "bestride", "bestrider", "bestridende" osv. uavhengig av ordendelser. Man kan brukes dev tools console for å finne riktig analysert versjon av et ord.
